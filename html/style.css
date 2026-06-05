@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+}
+html, body {
+    font-size: 20px;
+}
+body {
+    margin: 0;
+    line-height: 1.4;
+    font-family: sans-serif;
+}
+.header {
+    background: grey;
+    padding: 20px;
+    height: 700px;
+    color: #FFFFFF;
+    z-index: 2;
+    background-image:linear-gradient(to bottom, #1f1d1d, #0000), url("image\ de\ haut.jpg");
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size:100% 100%, cover;
+    background-attachment: local, fixed;
+}
+.header img {
+    width: 100%;
+    height: auto;
+}
+.header-title {
+    text-align: center;
+    font-style: italic;
+    text-transform: capitalize;
+    margin: 0;
+    width: 100%;
+    color: #FFF;
+    z-index: 4;
+    width: 480px;
+    flex: none;
+    white-space: nowrap;
+}
+.header-nav {
+    overflow: hidden;
+    text-align: center;
+    z-index: 3;
+   width: 100%;
+   display: flex;
+   justify-content: espace-evenly;
+}
+.header-nav a {
+    color: #FFF;
+   float: left;
+    width: 25%;
+    padding: 0 10px;
+    text-decoration: none;
+}
+.header-nav a:hover {
+    text-decoration: underline;
+}
+
+.principal {
+    background: rgb(226, 229, 233);
+    padding: 20px;
+    font-size: 16px;
+    z-index: 1;
+    flex: 1 1;
+}
+.principal p {
+    text-align: justify;
+    margin-bottom: 1.5rem;
+}
+.principal p:first-of-type::first-letter {
+    font-weight: bold;
+    font-size: 25px;
+}
+.footer {
+    background: lightslategray;
+    padding: 10px 20px;
+}
+.button {
+    color: #FFF;
+    background: #392cee;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 0.4em 0.5em;
+   
+    top: 0;
+    left: 0;
+}
+.alignleft {
+    float: left;
+    margin-right: 15px;
+}
+.alignright {
+    float: right;
+    margin-left: 15px;
+}
+hr {
+    clear: both;
+}
+.header-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.banner {
+    height: 300px;
+    background: #ccc;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
+    align-items: flex-start;
+}
+.banner h1 {
+    margin: 0 0 10px 0;
+}
+.banner p {
+    margin-top: 0;
+}
+.banner a {
+    text-decoration: none;
+    padding: 5px 10px;
+    background: blue;
+    color: #FFF;
+    line-height: 1;
+}
+.page {
+    display: flex;
+}
+.sidebar{
+    flex: none;
+    width: 250px;
+    background: #FFF;
+}

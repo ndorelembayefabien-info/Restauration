@@ -1,0 +1,35 @@
+ /* Style AJOUTÉ pour la nouvelle section image+texte */
+        .image-text-section {
+            display: flex;           
+            align-items: center;      
+            gap: 30px;                
+            margin: 20px 0;           
+            padding: 20px;             
+            background-color: #f9f9f9; /* Fond léger pour la section (optionnel) */
+            border-radius: 8px;        /* Coins arrondis (optionnel) */
+        }
+        .text-left {
+            flex: 1;                  
+        }
+
+        .image-right {
+            flex: 1;                  
+            text-align: center;        
+        }
+
+        .image-right img {
+            max-width: 100%;            /* L'image ne dépasse pas */
+            height: auto;               /* Garde les proportions */
+            border-radius: 8px;         /* Coins arrondis pour l'image */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Ombre légère (optionnel) */
+        }
+         /* Style pour que votre tableau reste comme avant */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+        }
+
+        td {
+            padding: 10px;
+        }

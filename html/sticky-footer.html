@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html, body {
+            height: 100%;
+            margin: 0;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            height: 60px;
+            background: #ccc;
+        }
+        footer {
+            height: 60px;
+            margin-top: auto;
+            background: #ccc;
+            flex: none;
+        }
+        main {
+            display: flex;
+            flex: 1 0;
+        }
+        article {
+            flex: 1 1;
+        }
+        aside {
+            width: 250px;
+            flex: none;
+            background: #EEE;
+        }
+    </style>
+</head>
+<body>
+    <header>Header</header>
+    <main>
+        <article>Article
+            <div style="height: 250px;"></div>
+        </article>
+        <aside>Sidebar</aside>
+    </main>
+    <footer>Footer</footer>
+</body>
+</html>
